@@ -78,12 +78,15 @@ To generate a simple image of the United Kingdom use the 'generate_image.py' scr
 
 # Known issues
 
-#### 1. Set up mapnik 2.3: Step './configure'
+#### 1. Set up mapnik 2.3: Error at './configure'
 ```
 Exiting... the following required dependencies were not found:
 - freetype-config (freetype-config program | try setting FREETYPE_CONFIG SCons option or configure with FREETYPE_LIBS & FREETYPE_INCLUDES)
-- boost development headers (more info see: https://github.com/mapnik/mapnik/wiki/Mapnik-Installation & http://www.boost.org/)
 
 See '/home/<user>/mapnik/config.log' for details on possible problems.
 ```
-https://github.com/mapnik/mapnik/issues/3211
+If you have Freetype installed, mapnik can't find its location. You can fix this by overwriting the location:
+
+    ./configure FREETYPE_INCLUDES=/path/to/include FREETYPE_LIBS=/path/to/lib
+
+(See also: https://github.com/mapnik/mapnik/issues/3211)
