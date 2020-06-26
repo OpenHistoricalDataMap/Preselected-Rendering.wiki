@@ -1,6 +1,5 @@
 # Customizing inc/datasource-settings.xml.inc
-For mapnik-stylesheets and preselected-rendering to use your database, you need to edit this file to match your configuration.
-Generate_view_tiles.py does not parse this file, so it ignores comments. Therefore, the correct database configuration needs to be the first occurence of parameters.
+As stated in [Deployment](https://github.com/OpenHistoricalDataMap/Preselected-Rendering/wiki/Deployment): For mapnik-stylesheets and preselected-rendering to use your database, you need to edit this file to match your configuration. Generate_view_tiles.py does not parse this file, so it ignores comments. Therefore, the correct database configuration needs to be the first occurence of parameters.
 
 # Customizing constants in 'generate_view_tiles.py'
 To configure the script to match your directory setting, edit 'generate_view_tiles.py' (section PSR constants):
@@ -14,7 +13,8 @@ To configure the script to match your directory setting, edit 'generate_view_til
 As stated before, this file is a heavily modified version of 'generate_tiles.py' from the [mapnik-stylesheets repository](https://github.com/openstreetmap/mapnik-stylesheets). The original file did not take any arguments and rendered according to hard-coded values. Neither did it handle errors nor validate values. So if you discover problems concerning usage of this script create an issue in this repository ([preselected-rendering](https://github.com/OpenHistoricalDataMap/Preselected-Rendering/issues)).
 
 ## From Command Line
-Type `$ python generate_view_tiles.py --help` for a usage explanation for both of the following ways.
+Type `$ python generate_view_tiles.py --help` for an explanation for usage from Command Line. 
+> Note: Communication Protocol will not be explained in help, please see below.
 
 `$ python generate_view_tiles.py [PARAMETERS]`
 
@@ -45,7 +45,7 @@ If any restriction is violated, the script will fail with an error message.
 
 If used correctly, the tiles will be rendererd and saved to [TILE_DIR / DATE / ZOOM / X / Y.png].
 
-### 2) Listen on a port
+### 2) Listen on a port - Communication Protocol
 If you use only `--port [PORT]` as parameter, the script will listen on the given port for an incoming TCP-connection. The process ends either by received command, KeyBoardInterrupt or by losing the connection.
 
 PORT - This number needs to be at least 5000 and the port needs to be available.
