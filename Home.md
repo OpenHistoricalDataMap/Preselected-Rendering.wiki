@@ -5,3 +5,4 @@ To ensure simple usage, the goal was to change as little as possible about mapni
 
 - To read about the concept and example-implementation, please refer to LINK.
 - The installation guide is found [here](https://github.com/OpenHistoricalDataMap/Preselected-Rendering/wiki/Deployment).
+- Learn about the [usage](https://github.com/OpenHistoricalDataMap/Preselected-Rendering/wiki/Usage) of this project.
