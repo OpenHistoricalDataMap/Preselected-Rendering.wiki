@@ -1,6 +1,6 @@
 # Preselected Rendering
 
-This project is a proof of concept. It aims to use Mapnik 2 to render data under certain conditions Mapnik itself has no concept of. In our case this condition is time ([OHDM-Project](https://github.com/OpenHistoricalDataMap)).
+This project is a proof of concept. It aims to use [Mapnik 2](https://github.com/mapnik/mapnik/tree/2.3.x) to render data under certain conditions Mapnik itself has no concept of. In our case this condition is time ([OHDM-Project](https://github.com/OpenHistoricalDataMap)).
 To ensure simple usage, the goal was to change as little as possible about Mapnik and the original stylesheets.
 
 - The concept and this projects implementation are explained [here](https://github.com/OpenHistoricalDataMap/Preselected-Rendering/wiki/Concept).
