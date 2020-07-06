@@ -18,7 +18,7 @@ Therefore, the basic algorithm should look like this:
 3. Ask Mapnik to start rendering using the altered queries
 4. Save the resulting tiles into a directory which includes this parameter
 
-
+![psr_concept](https://user-images.githubusercontent.com/46007883/86603964-0a355d80-bfa5-11ea-9821-a485d11c2559.jpg)
 
 # Project
 Because we couldn't setup the current version of Mapnik (Python-Bindings wouldn't work), we used [Mapnik 2](https://github.com/mapnik/mapnik/tree/2.3.x) and it's according [stylesheets](https://github.com/openstreetmap/mapnik-stylesheets).
