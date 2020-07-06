@@ -77,7 +77,7 @@ You should stick with the recommended defaults unless you know better.
 
 To generate a simple image of the United Kingdom use the 'generate_image.py' script.
 
-    ./generate_image.py # will output an 'image.png' file
+    python generate_image.py # will output an 'image.png' file
 
 
 # Known issues
