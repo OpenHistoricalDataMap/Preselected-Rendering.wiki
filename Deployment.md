@@ -28,8 +28,7 @@ Clone this repository:
 
 ### 2.1 Get world boundaries
 
-    mkdir Preselected-Rendering/world_boundaries
-    cd Preselected-Rendering/world_boundaries
+    cd Preselected-Rendering
 
 #### 2.1.1 Download the country borders and coastlines shapefiles
     wget http://tile.openstreetmap.org/world_boundaries-spherical.tgz # (51M)
@@ -42,13 +41,14 @@ Clone this repository:
 
 #### 2.1.2 Extract them into the repository
     tar -xzf world_boundaries-spherical.tgz
-    tar -xjf processed_p.tar.bz2
-    tar -xjf shoreline_300.tar.bz2
-    unzip ne_10m_populated_places.zip
-    unzip ne_110m_admin_0_boundary_lines_land.zip
+    tar -xjf processed_p.tar.bz2 -C world_boundaries
+    tar -xjf shoreline_300.tar.bz2 -C world_boundaries
+    unzip ne_10m_populated_places.zip -d world_boundaries
+    unzip ne_110m_admin_0_boundary_lines_land.zip -d world_boundaries
 
 #### 2.1.3 Clean up the archives
 
+    cd ..
     rm world_boundaries-spherical.tgz processed_p.tar.bz2 shoreline_300.tar.bz2 ne_10m_populated_places.zip ne_110m_admin_0_boundary_lines_land.zip
 
 ### 2.2 Install psycopg2
