@@ -54,7 +54,7 @@ Clone this repository:
 ### 2.2 Install psycopg2
 This is needed to access a postgres database.
 
-    pip install psycopg2
+    sudo pip install psycopg2
 
 ### 2.3 Customize Settings
 
