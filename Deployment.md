@@ -48,7 +48,6 @@ Clone this repository:
 
 #### 2.1.3 Clean up the archives
 
-    cd ..
     rm world_boundaries-spherical.tgz processed_p.tar.bz2 shoreline_300.tar.bz2 ne_10m_populated_places.zip ne_110m_admin_0_boundary_lines_land.zip
 
 ### 2.2 Install psycopg2
