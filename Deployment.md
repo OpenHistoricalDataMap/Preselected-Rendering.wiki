@@ -74,7 +74,7 @@ You should stick with the recommended defaults unless you know better.
 
 ## Testing rendering
 
-To generate a simple image of the United Kingdom use the 'generate_image.py' script.
+To generate a simple image of the area around the HTW in Berlin use the 'generate_image.py' script.
 
     python generate_image.py # will output an 'image.png' file
 
