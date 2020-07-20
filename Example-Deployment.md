@@ -50,7 +50,7 @@ Create Schemas:
 
 Create User and grant priviliges:
 
-    CREATE USER 'mapnik' WITH ENCRYPTED PASSWORD 'mapnik';
+    CREATE USER mapnik WITH ENCRYPTED PASSWORD 'mapnik';
 > You can use a different password, of course.
 
     GRANT ALL PRIVILIGES ON DATABASE testgis TO mapnik;
