@@ -59,9 +59,15 @@ Create User and grant priviliges:
     GRANT ALL PRIVILEGES ON SCHEMA rendering TO mapnik;
     GRANT ALL PRIVILEGES ON SCHEMA mapnik TO mapnik;
 
-### 2.3 Insert data with OHDMConverter
+Exit Database:
 
-Start a new Terminal.
+   \q
+
+Switch to installation directory:
+
+Change into the directory you want Mapnik and Preselected Rendering to be installed in.
+
+### 2.3 Insert data with OHDMConverter
 
 Download the OHDMConverter and a JDBC driver:
 
@@ -72,7 +78,7 @@ Download the OHDMConverter and a JDBC driver:
 Create config files for the OHDMConverter:
 
     touch intermediate.txt rendering.txt ohdm.txt mapnik.txt
-    for i in .txt; do echo -e 'servername:localhost\nportnumber:5432\nusername:mapnik\npwd:mapnik\ndbname:testgis\nschema:'${i%.} > $i; done
+    for i in *.txt; do echo -e 'servername:localhost\nportnumber:5432\nusername:mapnik\npwd:mapnik\ndbname:testgis\nschema:'${i%.*} > $i; done
 
 Download a sample .osm file:
 
@@ -103,7 +109,7 @@ If you don't have git, install it first:
 
 ### 3.1 Clone Mapnik
 
-	git clone -b 2.3.x https://github.com/mapnik/mapnik.git
+    git clone -b 2.3.x https://github.com/mapnik/mapnik.git
     cd mapnik
 
 ### 3.2 Install Mapnik dependencies
@@ -119,8 +125,15 @@ Install Boost 1.67:
 
 Install Proj:
 
-	sudo apt-get install proj-bin
-	sudo apt-get install libproj-dev
+    sudo apt-get install libproj-dev
+
+Install Freetype:
+
+    sudo apt-get install libfreetype6-dev
+
+Install libxml2:
+
+    sudo apt-get install libxml2-dev
 
 ### 3.3 Install Mapnik
 
