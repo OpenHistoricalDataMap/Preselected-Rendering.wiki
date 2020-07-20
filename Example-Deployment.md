@@ -87,6 +87,8 @@ Download a sample .osm file:
     wget -O testmap.osm "https://api.openstreetmap.org/api/0.6/map?bbox=13.5165,52.4502,13.5502,52.4618"
 > You can replace the coordinates with anything you want, but a larger bounding box results in a longer conversion process.
 
+> This downloads map data from the current OpenStreetMap project. The OHDMConverter fills the valid_until column of your database with the current date. To test timesensitive rendering, you will need to edit the values in the columns valid_since and valid_until of the tables in the schema mapnik for certain objects to match your test case.
+
 Install Java (at least Java 8):
 
     sudo apt install default-jre
