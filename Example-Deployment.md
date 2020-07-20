@@ -1,8 +1,10 @@
-Since there can be a few tricky situations when setting up Mapnik and Postgres, we are providing an exemplary installation guide here.
+Since setting up the dependencies needed for this project can be difficult, we are providing an exemplary installation guide. If you use a freshly installed system (see 1. System), you can use this as a line-by-line copy&paste guide, which will set up the complete project.\
+The comments are there to help you understand what the commands do.
 
 ## 1. System
 
-The System used for this guide is a Virtualbox running Ubuntu 20.04 (64bit).\
+The System used for this guide is a Virtual Machine running Ubuntu 20.04 (64bit), normal installation with all system updates done (Ubuntu will prompt you to update your system after installation).
+
 First of all, make sure your apt-get is up to date:
 
     sudo apt-get update
@@ -83,7 +85,7 @@ Create config files for the OHDMConverter:
 Download a sample .osm file:
 
     wget -O testmap.osm "https://api.openstreetmap.org/api/0.6/map?bbox=13.5165,52.4502,13.5502,52.4618"
-> You can replace the coordinates with anything you want, but a larger the bounding box results in a longer conversion process.
+> You can replace the coordinates with anything you want, but a larger bounding box results in a longer conversion process.
 
 Install Java (at least Java 8):
 
@@ -235,3 +237,7 @@ If you followed the instructions correctly, everything should be working now and
 > If you changed the bounding box in Step 2.3, the bounding box in generate_image.py has to be changed accordingly.
 
 This will output an image.png which you can open to check if the rendering was completed successfully.
+
+## Using generate_view_tiles.py
+
+To read about how to preselect your rendering data, refer to the [usage](https://github.com/OpenHistoricalDataMap/Preselected-Rendering/wiki/Usage).
