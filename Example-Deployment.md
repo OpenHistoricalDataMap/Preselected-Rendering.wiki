@@ -137,7 +137,7 @@ Install libxml2:
 
 ### 3.3 Install Mapnik
 
-	./configure FREETYPE_INCLUDES=-I/usr/include/freetype2 FREETYPE_LIBS=-L/usr/lib/x86_64-linux-gnu PROJ_LIBS=-L/usr/lib/x86_64-linux-gnu PROJ_INCLUDES=-I/usr/include CUSTOM_DEFINES="-DACCEPT_USE_OF_DEPRECATED_PROJ_API_H=1"
+    ./configure FREETYPE_INCLUDES=-I/usr/include/freetype2 FREETYPE_LIBS=-L/usr/lib/x86_64-linux-gnu PROJ_LIBS=-L/usr/lib/x86_64-linux-gnu PROJ_INCLUDES=-I/usr/include CUSTOM_DEFINES="-DACCEPT_USE_OF_DEPRECATED_PROJ_API_H=1"
     make
     sudo make install
 
@@ -192,11 +192,11 @@ Get the install file:
 
 Install pip:
 
-	sudo python get-pip.py
+    sudo python get-pip.py
 
 Remove install file:
 
-	rm get-pip.py
+    rm get-pip.py
 
 ### 4.3 Install psycopg2
 
