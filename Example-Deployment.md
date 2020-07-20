@@ -53,11 +53,11 @@ Create User and grant priviliges:
     CREATE USER mapnik WITH ENCRYPTED PASSWORD 'mapnik';
 > You can use a different password, of course.
 
-    GRANT ALL PRIVILIGES ON DATABASE testgis TO mapnik;
-    GRANT ALL PRIVILIGES ON SCHEMA intermediate TO mapnik;
-    GRANT ALL PRIVILIGES ON SCHEMA ohdm TO mapnik;
-    GRANT ALL PRIVILIGES ON SCHEMA rendering TO mapnik;
-    GRANT ALL PRIVILIGES ON SCHEMA mapnik TO mapnik;
+    GRANT ALL PRIVILEGES ON DATABASE testgis TO mapnik;
+    GRANT ALL PRIVILEGES ON SCHEMA intermediate TO mapnik;
+    GRANT ALL PRIVILEGES ON SCHEMA ohdm TO mapnik;
+    GRANT ALL PRIVILEGES ON SCHEMA rendering TO mapnik;
+    GRANT ALL PRIVILEGES ON SCHEMA mapnik TO mapnik;
 
 ### 2.3 Insert data with OHDMConverter
 
