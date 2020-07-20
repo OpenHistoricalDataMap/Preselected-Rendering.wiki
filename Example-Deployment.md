@@ -1,4 +1,4 @@
-Since setting up the dependencies needed for this project can be difficult, we are providing an exemplary installation guide. If you use a freshly installed system (see 1. System), you can use this as a line-by-line copy&paste guide, which will set up the complete project.\
+If you use a freshly installed system (see 1. System), you can use this as a line-by-line copy&paste guide, which will set up the complete project.\
 The comments are there to help you understand what the commands do.
 
 ## 1. System
