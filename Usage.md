@@ -1,5 +1,5 @@
 # Customizing inc/datasource-settings.xml.inc
-As stated in [Deployment](https://github.com/OpenHistoricalDataMap/Preselected-Rendering/wiki/Deployment): For mapnik-stylesheets and preselected-rendering to use your database, you need to edit this file to match your configuration. Generate_view_tiles.py does not parse this file, so it ignores comments. Therefore, the correct database configuration needs to be the first occurence of parameters.
+As stated in [Deployment](https://github.com/OpenHistoricalDataMap/Preselected-Rendering/wiki/Deployment): For mapnik-stylesheets and Preselected Rendering to use your database, you need to edit this file to match your configuration. Generate_view_tiles.py does not parse this file, so it ignores comments. Therefore, the correct database configuration needs to be the first occurence of parameters.
 
 # Customizing constants in 'generate_view_tiles.py'
 To configure the script to match your directory setting, edit 'generate_view_tiles.py' (section PSR constants):
