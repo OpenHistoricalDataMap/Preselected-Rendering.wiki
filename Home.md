@@ -7,4 +7,4 @@ To ensure simple usage, the goal was to change as little as possible about Mapni
 - The installation guide is found [here](https://github.com/OpenHistoricalDataMap/Preselected-Rendering/wiki/Deployment).
 - Learn about the [usage](https://github.com/OpenHistoricalDataMap/Preselected-Rendering/wiki/Usage) of this project.
 
-> This project was created and tested on Linux (Ubuntu 19.10) only. It should work on other Linux distributions as long as the dependencies can be installed.
+> This project was created and tested on Linux (Ubuntu 19.10 and Ubuntu 20.04) only. It should work on other Linux distributions as long as the dependencies can be installed.
