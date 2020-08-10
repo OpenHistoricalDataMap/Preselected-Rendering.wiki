@@ -3,7 +3,7 @@ The comments are there to help you understand what the commands do.
 
 ## 1. System
 
-The System used for this guide is a Virtual Machine running Ubuntu 20.04 (64bit), normal installation with all system updates done (Ubuntu will prompt you to update your system after installation).
+The System used for this guide is a Virtual Machine running the Desktop version of Ubuntu 20.04 (64bit), normal installation with all system updates done (Ubuntu will prompt you to update your system after installation).
 
 First of all, make sure your apt-get is up to date:
 
