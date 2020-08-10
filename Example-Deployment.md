@@ -63,7 +63,7 @@ Create User and grant priviliges:
 
 Exit Database:
 
-   \q
+    \q
 
 Switch to installation directory:
 
@@ -138,6 +138,9 @@ Install Freetype:
 Install libxml2:
 
     sudo apt-get install libxml2-dev
+
+> If the Server version of Ubuntu 20.04 is used, these libraries may be required as well:\
+`sudo apt install g++ libicu-dev`
 
 ### 3.3 Install Mapnik
 
